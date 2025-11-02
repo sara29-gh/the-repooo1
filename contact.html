@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>اتصل بنا - فعاليات دمشق</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="text/javascript" src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+</head>
+<body>
+
+  <header>
+    <!-- logo الشعار -->
+    <a href="/" class="logo-link">
+      <img src="logo.jpg" alt="اسم الموقع أو وصف الشعار" class="logo-image">
+    </a>
+        <h1>دليل فعاليات المدينة</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="events.html">الفعاليات</a></li>
+                <li><a href="about.html">عن الدليل</a></li>
+                <li><a href="contact.html">اتصل بنا</a></li>
+            </ul>
+            <!-- زر الترجمة -->
+            <div id="google_translate_element" class="translate-btn"></div>
+        </nav>
+    </header>
+
+<main>
+        <section class="contact-hero">
+            <div class="container">
+                <h1>اتصل بنا</h1>
+                <p>نحن هنا للإجابة على استفساراتك واستقبال مقترحاتك</p>
+            </div>
+        </section>
+
+        <section class="contact-content">
+            <div class="container">
+                <div class="contact-grid">
+                    <div class="contact-form-section">
+                        <h2>أرسل رسالة</h2>
+                        <form id="contactForm" class="contact-form">
+                            <div class="form-group">
+                                <label for="name">الاسم الكامل *</label>
+                                <input type="text" id="name" name="name" required>
+                                <span class="error-message" id="nameError"></span>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="email">البريد الإلكتروني *</label>
+                                <input type="email" id="email" name="email" required>
+                                <span class="error-message" id="emailError"></span>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="subject">الموضوع</label>
+                                <select id="subject" name="subject">
+                                    <option value="استفسار">استفسار</option>
+                                    <option value="مقترح">مقترح</option>
+                                    <option value="شكوى">شكوى</option>
+                                    <option value="تعاون">تعاون</option>
+                                    <option value="آخر">آخر</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="message">الرسالة *</label>
+                                <textarea id="message" name="message" rows="5" required></textarea>
+                                <span class="error-message" id="messageError"></span>
+                            </div>
+                            
+                            <button type="submit" class="submit-btn">إرسال الرسالة</button>
+                        </form>
+                        
+                        <div id="formMessage" class="form-message"></div>
+                    </div>
+                    
+                    <div class="contact-info-section">
+                        <h2>معلومات التواصل</h2>
+                        
+                        <div class="contact-method">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h3>العنوان</h3>
+                                <p>دمشق، سوريا<br>شارع الثقافة، بجانب المتحف الوطني</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-method">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h3>الهاتف</h3>
+                                <p>+963 94 561 5942<br>+963 95 274 2478</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-method">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h3>البريد الإلكتروني</h3>
+                                <p>sabofakher2@gmail.com<br>support@gmail.com</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-method">
+                            <div class="contact-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h3>ساعات العمل</h3>
+                                <p>الأحد - الخميس: 9:00 ص - 5:00 م<br>الجمعة والسبت: مغلق</p>
+                            </div>
+                        </div>
+                        
+                        <div class="social-contact">
+                            <h3>تابعنا على</h3>
+                            <div class="social-links">
+                                <a href="#" class="social-link">
+                                    <i class="fab fa-facebook-f"></i>
+                                    <span>Facebook</span>
+                                </a>
+                                <a href="#" class="social-link">
+                                    <i class="fab fa-twitter"></i>
+                                    <span>Twitter</span>
+                                </a>
+                                <a href="#" class="social-link">
+                                    <i class="fab fa-instagram"></i>
+                                    <span>Instagram</span>
+                                </a>
+                                <a href="#" class="social-link">
+                                    <i class="fab fa-linkedin-in"></i>
+                                    <span>LinkedIn</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!--  الخريطة -->
+        <section class="map-section">
+            <div class="container">
+                <h2>موقعنا على الخريطة</h2>
+                <div class="map-placeholder">
+                    <img src="https://via.placeholder.com/1200x400/CCCCCC/666666?text=خريطة+الموقع" alt="خريطة الموقع">
+                    <div class="map-overlay">
+                        <p>دمشق، سوريا - شارع الثقافة</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="contact-info">
+                <h3>معلومات التواصل</h3>
+                <div class="contact-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span>دمشق، سوريا</span>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-phone"></i>
+                    <span>+963 11 123 4567</span>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <span>info@example.com</span>
+                </div>
+            </div>
+
+            <!-- روابط سريعة -->
+            <div class="quick-links">
+                <h3>روابط سريعة</h3>
+                <ul>
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="about.html">من نحن</a></li>
+                    <li><a href="events.html">الفعاليات</a></li>
+                    <li><a href="contact.html">اتصل بنا</a></li>
+                </ul>
+            </div>
+
+            <div class="social-media">
+                <h3>تابعنا على</h3>
+                <div class="social-icons">
+                    <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <div class="copyright">
+            <p>&copy; 2025 فعاليات دمشق. جميع الحقوق محفوظة.</p>
+        </div>
+    </footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+<script src="main.js"></script>
+</body>
+</html>

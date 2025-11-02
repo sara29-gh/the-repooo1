@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>دليل فعاليات المدينة</title>
+<link rel="stylesheet" href="style.css">
+<script type="text/javascript" src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
+</head>
+<body>
+     <header >
+        <!-- logo الشعار -->
+    <a href="/" class="logo-link">
+      <img src="logo.jpg" alt="اسم الموقع أو وصف الشعار" class="logo-image">
+    </a>
+        <h1>دليل فعاليات المدينة</h1>
+        <div id="google_translate_element" class="translate-container"></div>
+        <div class="theme-toggle-container">
+    <button id="themeToggle" class="theme-toggle" aria-label="تبديل وضع الظلام">
+        <span class="theme-icon">🌙</span>
+    </button>
+</div>
+        <nav>
+            <ul>
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="events.html">الفعاليات</a></li>
+                <li><a href="about.html">عن الدليل</a></li>
+                <li><a href="contact.html">اتصل بنا</a></li>
+            </ul>
+            
+        </nav>
+    </header>
+
+    <main>
+<!--قسم الترحيب-->
+        <section class="welcome-section">
+            <div class="container">
+                <div class="welcome-content">
+                    <h2>أهلاً وسهلاً بك في عالم الفعاليات الدمشقية</h2>
+                    <p>هذا الموقع دليلك الشامل لاكتشاف أهم الفعاليات الثقافية والفنية التي تقام في دمشق. استكشف عالم الإبداع واغمر نفسك في تجارب فريدة تتنوع بين المعارض الفنية، الحفلات الموسيقية، العروض المسرحية، والمؤتمرات الثقافية.</p>
+                    <div class="cta-buttons">
+                        <a href="events.html" class="btn primary">اكتشف فعاليات اليوم</a>
+                        <a href="events.html" class="btn secondary">تصفح جميع الفعاليات</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="images-section">
+            <img src="foto2.jpg" alt="الصورة الأولى" width="300">
+            <img src="foto4.jpg" alt="الصورة الثانية" width="300">
+            <img src="foto6.jpg" alt="الصورة الثالثة" width="300">
+        </div>
+    
+        <section class="featured-events mb-5">
+            <h2 class="text-center mb-4">فعاليات بارزة هذا الأسبوع</h2>
+            <div class="row" id="featuredEvents">
+                <!--  JavaScript -->
+            </div>
+        </section>
+
+        <!-- قسم تصنيفات سريعة أزرار -->
+        <section class="cat-section">
+        <h2 class="cat-title">التصنيفات</h2>
+        <div class="cat-buttons">
+            <button class="cat-btn active" data-category="all">الكل</button>
+            <button class="cat-btn" data-category="ثقافة">ثقافة</button>
+            <button class="cat-btn" data-category="رياضة">رياضة</button>
+            <button class="cat-btn" data-category="موسيقى">موسيقى</button>
+            <button class="cat-btn" data-category="تعليم">تعليم</button>
+            <button class="cat-btn" data-category="ترفيه">ترفيه</button>
+        </div>
+    </section>
+<!-- أحدث الفعاليات -->
+<section class="events">
+    <div class="container">
+        <h2 class="title">أحدث الفعاليات</h2>
+        <div class="events-grid" id="latestEvents">
+            <!-- JavaScript -->
+        </div>
+        <div class="more-btn-container">
+            <button id="loadMore" class="btn-more">عرض المزيد</button>
+        </div>
+    </div>
+</section>
+
+        <!-- فريق العمل -->
+        <section class="team">
+        <h1 class="title">فريق العمل</h1>
+        
+        <div class="team-grid">
+            <div class="member">
+                <h2 class="member-name">سارة أبو فخر</h2>
+                <p class="member-role">مطورة مواقع - تطوير الواجهة الأمامية</p>
+                <p class="member-desc">مسؤولة عن تطوير الواجهة الأمامية وتجربة المستخدم</p>
+            </div>
+            
+            <div class="member">
+                <h2 class="member-name">ايه طربين</h2>
+                <p class="member-role">مطور مواقع - تطوير الواجهة الأمامية</p>
+                <p class="member-desc">مسؤول عن تطوير الواجهة الأمامية وتجربة المستخدم</p>
+            </div>
+            
+            <div class="member">
+                <h2 class="member-name">غالية أبو فخر</h2>
+                <p class="member-role">مصممة غرافيك</p>
+                <p class="member-desc">مسؤولة عن التصميم والتنسيق والشعارات والهوية البصرية للمنصة</p>
+            </div>
+            
+            <div class="member">
+                <h2 class="member-name">ميار ملحم</h2>
+                <p class="member-role">باحث فعاليات</p>
+                <p class="member-desc">مسؤول عن البحث عن جميع الفعاليات الدولية القادمة وتفاصيل كل فعالية</p>
+            </div>
+            
+            <div class="member">
+                <h2 class="member-name">نور الدين الدوماني</h2>
+                <p class="member-role">مسؤول GitHub</p>
+                <p class="member-desc">مسؤول عن إنشاء حساب على GitHub والحصول على رابط الموقع</p>
+            </div>
+        </div>
+    </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <!-- معلومات التواصل -->
+            <div class="contact-info">
+                <h3>معلومات التواصل</h3>
+                <div class="contact-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span>دمشق، سوريا</span>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-phone"></i>
+                    <span>+963 11 123 4567</span>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <span>info@example.com</span>
+                </div>
+            </div>
+
+            <!-- روابط سريعة -->
+            <div class="quick-links">
+                <h3>روابط سريعة</h3>
+                <ul>
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="about.html">من نحن</a></li>
+                    <li><a href="events.html">الفعاليات</a></li>
+                    <li><a href="contact.html">اتصل بنا</a></li>
+                </ul>
+            </div>
+
+            <!-- وسائل التواصل الاجتماعي -->
+            <div class="social-media">
+                <h3>تابعنا على</h3>
+                <div class="social-icons">
+                    <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <!-- حقوق النشر -->
+        <div class="copyright">
+            <p>&copy; 2025 فعاليات دمشق. جميع الحقوق محفوظة.</p>
+        </div>
+    </footer>
+
+<!-- Bootstrap & jQuery JS -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Font Awesome -->
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+    <!-- Custom JS -->
+    <script src="main.js"></script>
+<!-- إضافة Google Translate API -->
+</body>
+</html>
